@@ -1,6 +1,7 @@
 const form = document.querySelector('form');
 const duration = document.querySelector('#duration');
 const daily = document.querySelector('#daily');
+const required = document.querySelector('#required');
 const bytesPerUnit = { GB: 1e9, TB: 1e12, GiB: 2 ** 30, TiB: 2 ** 40 };
 const format = new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 2 });
 function update() {
@@ -10,11 +11,15 @@ function update() {
   const days = bytes / dailyBytes;
   if (!form.checkValidity() || !Number.isFinite(days)) {
     duration.textContent = '—';
-    daily.textContent = '请填写有效容量、码率与整数通道数。';
+    daily.textContent = '请填写有效容量、码率、整数通道数和目标天数。';
+    required.textContent = '';
     return;
   }
   duration.textContent = days >= 1 ? format.format(days) + ' 天' : format.format(days * 24) + ' 小时';
   daily.textContent = '每天写入约 ' + format.format(dailyBytes / 1e9) + ' GB';
+  const target = Number(values.get('retention'));
+  const unit = values.get('unit');
+  required.textContent = '保留 ' + target + ' 天约需 ' + format.format(dailyBytes * target / bytesPerUnit[unit]) + ' ' + unit;
 }
 form.addEventListener('input', update);
 update();

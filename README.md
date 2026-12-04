@@ -1,6 +1,6 @@
 # 录像容量计算器
 
-填写可用于录像的磁盘容量、每通道平均码率与通道数，页面会显示保留天数和每日写入量。TB 与 GB 使用十进制，TiB 与 GiB 使用二进制。
+填写可用于录像的磁盘容量、每通道平均码率与通道数，页面会显示保留天数和每日写入量。输入目标保留天数还可反算需要的磁盘容量。TB 与 GB 使用十进制，TiB 与 GiB 使用二进制。
 
 它使用原生 HTML 与 JavaScript，计算在浏览器中完成。 本插件作为独立仓库开发和发版。程序与安装包内的网关适配器使用 GPL-3.0-only。
 
@@ -26,4 +26,4 @@ python xmhub-plugin.pyz dev . --port 8000
 python xmhub-plugin.pyz pack . --unsigned --out dist
 ```
 
-GitHub Actions 的 **发布插件** 工作流从主分支发布当前 `plugin.json` 版本。维护者需配置长期 P-256 私钥的 Actions Secret `PLUGIN_SOURCE_SIGNING_KEY`。工作流会公开已签名的发行附件，回读并验证，再更新同仓库的 `catalog` 分支。[开发工具和协议](https://github.com/zhao0349/xiaomi-nas-plugin-hub/blob/main/docs/EXTENSION_DEVELOPMENT.md)
+GitHub Actions 的 **发布插件** 工作流从主分支发布当前 `plugin.json` 版本。维护者需配置长期 P-256 私钥的 Actions Secret `PLUGIN_SOURCE_SIGNING_KEY`。工作流会公开已签名的发行附件，回读并验证，再更新同仓库的 `catalog` 分支。[开发工具和协议](https://github.com/zhao0349/xiaomi-nas-plugin-hub/blob/95dbe9f7cbbe54255bcbdbee643609343a56f2e8/docs/EXTENSION_DEVELOPMENT.md)

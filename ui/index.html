@@ -4,5 +4,6 @@
 <body><main><h1>录像容量计算器</h1><p>按连续录像、各通道平均码率相同估算。</p>
 <form><label>录像可用容量<div class="capacity"><input type="number" name="capacity" min="0.001" step="any" value="4" required><select name="unit" aria-label="容量单位"><option>TB</option><option>TiB</option><option>GB</option><option>GiB</option></select></div></label>
 <label>每通道平均码率（Mb/s）<input type="number" name="bitrate" min="0.001" step="any" value="4" required></label>
-<label>通道数<input type="number" name="channels" min="1" step="1" value="2" required></label></form>
-<section aria-live="polite"><h2>预计保留时间</h2><output id="duration"></output><p id="daily"></p></section></main></body></html>
+<label>通道数<input type="number" name="channels" min="1" step="1" value="2" required></label>
+<label>目标保留天数<input type="number" name="retention" min="1" step="1" value="30" required></label></form>
+<section aria-live="polite"><h2>预计保留时间</h2><output id="duration"></output><p id="daily"></p><p id="required"></p></section></main></body></html>
