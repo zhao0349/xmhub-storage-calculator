@@ -1,0 +1,6 @@
+:root{font:16px/1.6 system-ui,sans-serif;color:#18352f;background:#f1f5ef;color-scheme:light}*{box-sizing:border-box}body{margin:0}
+main{max-width:49rem;margin:clamp(1rem,7vw,5rem) auto;padding:0 1.2rem}h1{font-size:clamp(1.6rem,5vw,2.3rem);margin:0}
+p{color:#49635b;margin:.35rem 0 1.3rem}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem;background:white;border:1px solid #ccd9cf;border-radius:.9rem;padding:1.3rem}
+label{display:block;font-weight:600}input,select{width:100%;min-width:0;margin-top:.5rem;padding:.6rem;border:1px solid #94aa9d;border-radius:.4rem;font:inherit;color:inherit;background:white}
+.capacity{display:flex;gap:.3rem}.capacity select{width:5rem}section{padding:1.3rem;margin-top:1rem;border-radius:.9rem;background:#214e42;color:white}
+h2{font-size:1rem;font-weight:500;margin:0}output{display:block;font-size:clamp(1.8rem,6vw,3rem);font-weight:700;font-variant-numeric:tabular-nums}section p{color:#d3e7d9;margin:0}

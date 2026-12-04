@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>录像容量计算器</title><link rel="stylesheet" href="./style.css"><script src="./calculator.js" defer></script></head>
+<body><main><h1>录像容量计算器</h1><p>按连续录像、各通道平均码率相同估算。</p>
+<form><label>录像可用容量<div class="capacity"><input type="number" name="capacity" min="0.001" step="any" value="4" required><select name="unit" aria-label="容量单位"><option>TB</option><option>TiB</option><option>GB</option><option>GiB</option></select></div></label>
+<label>每通道平均码率（Mb/s）<input type="number" name="bitrate" min="0.001" step="any" value="4" required></label>
+<label>通道数<input type="number" name="channels" min="1" step="1" value="2" required></label></form>
+<section aria-live="polite"><h2>预计保留时间</h2><output id="duration"></output><p id="daily"></p></section></main></body></html>

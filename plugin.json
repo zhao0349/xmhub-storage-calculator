@@ -1,0 +1,14 @@
+{
+  "id": "storage-calculator",
+  "name": "录像容量计算器",
+  "summary": "根据磁盘容量、码率与通道数估算录像保留时间。",
+  "category": "media",
+  "pluginId": 59002,
+  "port": 19872,
+  "version": "0.1.0",
+  "author": "zhao0349",
+  "source": "https://github.com/zhao0349/xmhub-storage-calculator",
+  "license": "GPL-3.0-only",
+  "minHubVersion": "1.3.2",
+  "architecture": "any"
+}
