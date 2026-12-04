@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "name": "录像容量计算器",
+  "generatedAt": 1796355880,
+  "categories": [
+    {
+      "id": "monitoring",
+      "label": "系统监控"
+    },
+    {
+      "id": "container",
+      "label": "容器管理"
+    },
+    {
+      "id": "backup",
+      "label": "备份与同步"
+    },
+    {
+      "id": "download",
+      "label": "下载管理"
+    },
+    {
+      "id": "files",
+      "label": "文件共享"
+    },
+    {
+      "id": "media",
+      "label": "影音与安防"
+    }
+  ],
+  "packages": [
+    {
+      "id": "storage-calculator",
+      "name": "录像容量计算器",
+      "version": "0.1.0",
+      "category": "media",
+      "categoryLabel": "影音与安防",
+      "summary": "根据磁盘容量、码率与通道数估算录像保留时间。",
+      "pluginId": 59002,
+      "port": 19872,
+      "uiKey": "storage-calculator",
+      "bundle": "bundles/storage-calculator-0.1.0.bundle.zip",
+      "signature": "bundles/storage-calculator-0.1.0.bundle.zip.sig",
+      "releaseTag": "plugin-storage-calculator-v0.1.0",
+      "assetName": "storage-calculator-0.1.0.mihub",
+      "assetSize": 40267,
+      "sha256": "3056457c67b87065b8ae503c0aaae3d4d341b70f10d98598049e8de6eccca301",
+      "iconSha256": "fa9d839a3515f42614be95d1cf3ec1dd8d070bf6bd9002bccd970bd144f4dd3f",
+      "icon": "icons/storage-calculator.png",
+      "channel": "stable",
+      "navigation": {
+        "entryPath": "/plugin/__URL_USER_ID__/storage-calculator/",
+        "sortid": 59002,
+        "urls": []
+      },
+      "entry": {
+        "type": "unix-http"
+      },
+      "extension": {
+        "author": "zhao0349",
+        "source": "https://github.com/zhao0349/xmhub-storage-calculator",
+        "license": "GPL-3.0-only",
+        "minHubVersion": "1.3.2",
+        "architecture": "any"
+      }
+    }
+  ]
+}
